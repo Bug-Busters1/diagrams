@@ -17,7 +17,7 @@
 ---
 
 ## 1. Overview
-This document specifies the system flow, structural architecture, and behavioral dynamics for the **QA Assistant System & Smart AI-Powered Bug Triage**. It demonstrates how data flows between client components, the FastAPI backend, PostgreSQL storage, and the external AI Engine.
+This document specifies the system flow, structural architecture, and behavioral dynamics for the **QA Assistant System & Smart AI-Powered Bug Triage**. It demonstrates how data flows between the client components, the FastAPI backend, the database, and the AI engine.
 
 ---
 
@@ -43,7 +43,7 @@ Object-oriented class structure detailing domain models and service interactions
 ---
 
 ## 4. Sequence Diagram
-Timeline of messages exchanged between the Frontend, FastAPI Backend, PostgreSQL DB, and External AI Service.
+Timeline of messages exchanged between the frontend, the FastAPI backend, the database and the AI service. The diagram was drawn from the M3 design; the build keeps its data in SQLite and runs the triage model in-process, so there is no separate AI service to call.
 
 ![Sequence Diagram](./AI%20Bug%20Triage%20Platform-2026-11-10-153025.png)
 
